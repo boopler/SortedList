@@ -47,7 +47,7 @@ public class SortedListGUI extends JFrame {
 
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         pack();
-        setLocationRelativeTo(null); // center on screen
+        setLocationRelativeTo(null);
         setVisible(true);
     }
 
